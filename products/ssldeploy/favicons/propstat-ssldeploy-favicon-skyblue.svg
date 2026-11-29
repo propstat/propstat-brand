@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1{fill:#dde5ed}
+      .cls-2{fill:#002855;fill-rule:evenodd}
+      .cls-3{fill:#5589c6}
+      .cls-4{fill:#002855}
+    </style>
+  </defs>
+  <title>favicon-skyblue</title>
+  <g id="Favicon_Dark" data-name="Favicon Dark">
+    <g>
+      <rect x="0" y="0" width="32" height="32" class="cls-1"/>
+      <g>
+        <polyline points="15.425,21.053 10.385,21.054 4.77,21.054 10.097,11.465 11.249,13.539 8.227,18.979 14.272,18.979 15.425,21.053" class="cls-2"/>
+        <path d="M13.193 16 L10.385 10.946 L12.69 10.946 L15.532 16.062 L22.124 16.01 L19.31 10.946 L21.615 10.946 L24.423 16 L27.23 21.054 L21.615 21.054 L16 21.053 Z M20.356 17.601 L18.824 17.603 L18.828 17.61 L17.474 17.614 L18.389 19.073 L19.738 19.068 L20.748 20.687 L22.28 20.685 L21.269 19.063 L22.472 19.059 L21.558 17.601 L20.359 17.605 Z" class="cls-3"/>
+        <polygon points="13.34,10.963 18.638,10.946 18.753,11.129 19.769,12.958 14.458,12.975" class="cls-4"/>
+      </g>
+    </g>
+  </g>
+</svg>

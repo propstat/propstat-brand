@@ -23,6 +23,7 @@ Please DO NOT alter the shape, proportion, color or orientation of the logos.
 ## Logo & Titles  
 - Logo: Outfit Ultra Bold
 - Tagline & Subtitles: Outfit Medium
+
 The fonts are licensed under [OFL License](https://openfontlicense.org/). 
 
 ## Regular Paragraphs
