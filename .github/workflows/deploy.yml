@@ -22,7 +22,6 @@ jobs:
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
-          log-level: verbose
 
   deploy-production:
     if: github.ref_name == 'main'
