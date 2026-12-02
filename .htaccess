@@ -1,0 +1,14 @@
+# Serve ./index.html when a 404 occurs
+ErrorDocument 404 /index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1. Redirect all non-HTTPS requests to HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # 2. Return a 404 status code for the root URL (/)
+  # Apache triggers ErrorDocument 404 (/index.html) with a 404 HTTP status
+  RewriteRule ^$ - [R=404,L]
+</IfModule>

@@ -1,0 +1,7 @@
+{
+  "icons": [
+    { "src": "./static/favicons/propstat-favicon-dark-192x192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./static/favicons/propstat-favicon-dark-512x512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
+    { "src": "./static/favicons/propstat-favicon-dark-512x512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
