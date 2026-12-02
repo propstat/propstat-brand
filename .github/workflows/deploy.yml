@@ -1,0 +1,22 @@
+name: Deploy via FTPS
+
+on:
+  push:
+    branches:
+      - dev
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Deploy via FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ github.ref_name == 'main' && secrets.PRODUCTION_FTP_SERVER || secrets.STAGING_FTP_SERVER }}
+          username: ${{ github.ref_name == 'main' && secrets.PRODUCTION_FTP_USERNAME || secrets.STAGING_FTP_USERNAME }}
+          password: ${{ github.ref_name == 'main' && secrets.PRODUCTION_FTP_PASSWORD || secrets.STAGING_FTP_PASSWORD }}
+          protocol: ftps
