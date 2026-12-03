@@ -3,19 +3,19 @@ name: Deploy via FTPS
 on:
   push:
     branches:
-      - dev
       - main
+      - production
 
 jobs:
   deploy-staging:
-    if: github.ref_name == 'dev'
+    if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     environment: staging
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
 
-      - name: Deploy to staging via FTPS
+      - name: STAGING Deploy (FTPS)
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -24,14 +24,14 @@ jobs:
           protocol: ftps
 
   deploy-production:
-    if: github.ref_name == 'main'
+    if: github.ref_name == 'production'
     runs-on: ubuntu-latest
     environment: production
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
 
-      - name: Deploy to production via FTPS
+      - name: PROD Deploy (FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
