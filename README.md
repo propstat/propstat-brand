@@ -1,5 +1,7 @@
-[![Deploy Staging](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml/badge.svg?branch=dev)](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml)
-[![Deploy Production](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml)
+| **Branch** | **Deployment Status**                                                                                                                                                                          |
+|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| DEV        | [![Deploy Staging](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml/badge.svg?branch=dev)](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml)     |
+| Production | [![Deploy Production](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/propstat/propstat-brand/actions/workflows/deploy.yml) |
 
 > [!CAUTION]
 > No License on brand assets is given.
