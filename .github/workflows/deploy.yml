@@ -31,7 +31,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v6
 
-      - name: PROD Deploy (FTPS
+      - name: PROD Deploy (FTPS)
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
